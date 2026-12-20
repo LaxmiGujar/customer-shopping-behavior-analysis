@@ -3,7 +3,11 @@
 End-to-end analysis of **3,900 retail customers** using **Python, SQL (PostgreSQL) and Power BI**. The project cleans the data, builds customer segments, answers business questions on revenue, discounts, subscriptions, shipping and product ratings, and presents the results in an interactive dashboard.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/75b553ce-48ae-49b4-adf5-df41c3abd2c9" alt="Power BI dashboard: Customer Shopping Behaviour Analysis" width="750">
+  <img
+    src="https://github.com/user-attachments/assets/98821aaf-9faa-4031-b0dd-1c042ce87f5a"
+    alt="Power BI dashboard: Customer Shopping Behaviour Analysis"
+    width="750"
+  >
 </p>
 
 ## Problem and Goal
@@ -11,7 +15,11 @@ End-to-end analysis of **3,900 retail customers** using **Python, SQL (PostgreSQ
 A retail store wants to understand who its customers are, what drives revenue, and whether discounts, subscriptions and shipping options really change spending.
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/f6a25e75-235d-49ed-9509-81b7c80fdca6" alt="Problem and goal slide" width="750">
+  <img
+    src="https://github.com/user-attachments/assets/6790a267-a45b-4a9f-8a6c-3d5e8193dd84"
+    alt="Screenshot 2026-11-22 103918"
+    width="750"
+  >
 </p>
 
 **Key questions**
@@ -53,13 +61,21 @@ A retail store wants to understand who its customers are, what drives revenue, a
 **Python (Jupyter Notebook)**
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/4a10c630-44b4-4861-b73e-608e466a1571" alt="Jupyter notebook analysis" width="800">
+  <img
+    src="https://github.com/user-attachments/assets/567d7cc0-daa1-4be3-ad7e-fc7f82725944"
+    alt="Screenshot 2026-11-22 103346"
+    width="750"
+  >
 </p>
 
 **SQL (pgAdmin 4)**
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/c30c1c34-aacb-43fc-8278-66ea9556e890" alt="SQL queries in pgAdmin" width="700">
+  <img
+    src="https://github.com/user-attachments/assets/501ec603-d5d4-4187-825c-37ae6e045ca0"
+    alt="Screenshot 2026-11-22 103820"
+    width="750"
+  >
 </p>
 
 ## Business Questions Answered
